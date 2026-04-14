@@ -3,32 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="bmi.css">
-    <script src="bmi.js"></script>
     <title>BMI Calculator</title>
-</head>
-<body>
-    <div class="container">
-        <h1>BMI Calculator</h1>
-        <input type="number" id="weight" placeholder="Enter weight in kg">
-        <input type="number" id="height" placeholder="Enter height in meters">
-        <button onclick="calculateBMI()">Calculate BMI</button>
-        <div class="result" id="result"></div>
-        <div class="image" id="image"></div>
-    </div>
 
-    <footer>
-        Created with ❤️ by <a href="#">Rathod Tarun</a>
-    </footer>
-</body>
-</html>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMI Calculator</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -134,12 +110,8 @@
         }
 
         @keyframes fadeIn {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
+            from { opacity: 0; }
+            to { opacity: 1; }
         }
 
         @keyframes slideDown {
@@ -165,18 +137,23 @@
         }
     </style>
 </head>
+
 <body>
+
     <div class="container">
         <h1>BMI Calculator</h1>
+
         <input type="number" id="weight" placeholder="Enter weight in kg">
         <input type="number" id="height" placeholder="Enter height in meters">
+
         <button onclick="calculateBMI()">Calculate BMI</button>
+
         <div class="result" id="result"></div>
         <div class="image" id="image"></div>
     </div>
 
     <footer>
-        Created with ❤️ by <a href="#">Your Name</a>
+        Created with ❤️ by <a href="#">Manish Patil</a>
     </footer>
 
     <script>
@@ -214,5 +191,6 @@
             imageDiv.innerHTML = `<img src="${imageUrl}" alt="${category}">`;
         }
     </script>
+
 </body>
 </html>
